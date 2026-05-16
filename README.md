@@ -11,6 +11,8 @@ A fully local, privacy-preserving Agentic RAG system engineered to parse, analyz
 - **Frontend Dashboard:** Interactive browser UI built using Streamlit.
 
 ## Repository Structure
+
+```text
 enterprise-llm-auditor/
 ├── config/
 │   └── llm_config.yaml      # Centralized system configurations
