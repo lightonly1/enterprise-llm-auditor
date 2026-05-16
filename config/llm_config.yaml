@@ -1,0 +1,20 @@
+system:
+  device: "cpu"
+
+embeddings:
+  provider: "huggingface"
+  model_name: "BAAI/bge-small-en-v1.5"
+
+vector_store:
+  persist_directory: "data/chroma_db"
+  collection_name: "financial_compliance_docs"
+
+processing:
+  chunk_size: 600
+  chunk_overlap: 60
+
+llm:
+  provider: "ollama"
+  model_name: "mistral"
+  base_url: "http://localhost:11434"
+  temperature: 0.0
